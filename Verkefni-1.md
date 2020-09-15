@@ -1,6 +1,9 @@
-# 1:
-i: Gagnapinni 13 á arduino er með led sem sýnir hvort það sé kveikt á því eða ekki.
-ii: Digital er annað hvort kveikt eða slökkt (0 eða 1), analog á arduino er á bilinu 0 - 255.
-iii: PWN er í rauninni leið fyrir digital pinna að líkja eftir analog pinnum með því að kveikja og slökkva á sér mjög hratt.
+# 6: [6: Pushbutton (Digital input)](https://www.youtube.com/watch?v=MxmztT2krec&ab_channel=HjalmarHSverrisson)
 
-# 2:
+# 7: [Potentiometer (Analog Input)](https://www.youtube.com/watch?v=RbeuejlnQqI&ab_channel=HjalmarHSverrisson)
+
+# 9: [9: PIR Motion Sensor (Digital input)](https://www.youtube.com/watch?v=lM_plEg3pmU&ab_channel=HjalmarHSverrisson)
+
+# 10: [10: Photoresistor (Analog Input)](https://www.youtube.com/watch?v=8lq9Osu3IzQ&ab_channel=HjalmarHSverrisson)
+
+# 11: [11: Ultrasonic Distance Sensor](https://www.youtube.com/watch?v=y0ju0ej4_gA&ab_channel=HjalmarHSverrisson)
