@@ -4,7 +4,7 @@
 
 Hver er munurinn á rafhlöðu og rafþétti?
 
-- Svar:
+- Svar: Rafhlaða býr til rafmagn í gegnum efnahvarf. Rafþéttir þarf að hlaðast.
 
 ## 4.2 Servo Motors (2%)
 
