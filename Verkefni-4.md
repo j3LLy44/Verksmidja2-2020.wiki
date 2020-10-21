@@ -21,12 +21,12 @@ Hver er munurinn á rafhlöðu og rafþétti?
 2. Hvað snýst servo motor margar gráður þegar hár púls (e. pulse) varir í 1.5 millisekúndur?
     - Svar: 90 gráður.
 3. Útskýring á map fallinu:
-    - Svar:
+    - Svar: Breytir gildi á bilinu 0 - 1023 yfir í gildi á bilinu 0 - 180 gráður.
 
 ## 4.3 Transistorar (1%)
 
 1. Hvað gerir transistor?
-   - Svar:
+   - Svar: 
 2. Hver er munurinn á NPN og PNP transistorum?
    - Svar:
 
