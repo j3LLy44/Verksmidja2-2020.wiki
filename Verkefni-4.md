@@ -17,9 +17,9 @@ Hver er munurinn á rafhlöðu og rafþétti?
 [Hlekkur á kóða - Potentiometer]()
 
 1. Afhverju er heppilegt að nota rafþéttir með servo motor?
-    - Svar:
+    - Svar: Servo mótor tekur inn mikið af straum á stuttum millibilum, rafþéttir getur virkað sem 'buffer' fyrir þetta og smooth-ar það út.
 2. Hvað snýst servo motor margar gráður þegar hár púls (e. pulse) varir í 1.5 millisekúndur?
-    - Svar:
+    - Svar: 90 gráður.
 3. Útskýring á map fallinu:
     - Svar:
 
